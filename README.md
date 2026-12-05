@@ -158,6 +158,40 @@ The generated HTML reports are stored in the `newman/` directory by default.
 - Response execution time
 - Test execution summary
 
+## 🔄 CI/CD Automation – GitHub Actions
+
+This project integrates GitHub Actions with Newman CLI to automate REST API testing.
+
+### Workflow Features
+
+- Automatic execution on push and pull requests.
+- Manual workflow execution.
+- Automated Node.js environment setup.
+- Newman CLI installation.
+- CSV-based data-driven testing.
+- HTML Extra report generation.
+- Test report artifact upload.
+
+### Workflow Configuration
+
+The workflow configuration is available at:
+
+`.github/workflows/api-testing.yml`
+
+### Execute Workflow Manually
+
+1. Open the GitHub repository.
+2. Navigate to the **Actions** tab.
+3. Select **Library API Automation Testing**.
+4. Click **Run workflow**.
+5. Wait for test execution to complete.
+6. Download the **Library-API-Test-Report** artifact.
+
+### CI/CD Execution Flow
+
+Push Code → GitHub Actions → Newman CLI → API Testing → HTML Report → Upload Artifact
+
+
 ## 🎯 Learning Outcomes
 
 - REST API testing using Postman

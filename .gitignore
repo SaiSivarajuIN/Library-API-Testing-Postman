@@ -155,3 +155,19 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Node.js dependencies
+node_modules/
+
+# Generated Newman reports
+newman/
+
+# Log files
+*.log
+
+# Environment secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
