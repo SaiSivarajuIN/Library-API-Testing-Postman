@@ -1,10 +1,10 @@
 {
   "info": {
-    "_postman_id": "be0c945e-99d3-469b-89ce-dd36ae8b8711",
+    "_postman_id": "cf0389a0-20b2-4c5e-889a-44bf8e5afdec",
     "name": "LibraryAPI",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "53765234",
-    "_collection_link": "https://go.postman.co/collection/53765234-be0c945e-99d3-469b-89ce-dd36ae8b8711?source=collection_link"
+    "_collection_link": "https://go.postman.co/collection/53765234-cf0389a0-20b2-4c5e-889a-44bf8e5afdec?source=collection_link"
   },
   "item": [
     {
@@ -62,7 +62,59 @@
           "script": {
             "type": "text/javascript",
             "exec": [
-              "onData = pm.response.json();\n\nlet jsonSchema = {\n  \"type\": \"array\",\n  \"items\": [\n    {\n      \"type\": \"object\",\n      \"properties\": {\n        \"book_name\": {\n          \"type\": \"string\"\n        },\n        \"isbn\": {\n          \"type\": \"string\"\n        },\n        \"aisle\": {\n          \"type\": \"string\"\n        },\n        \"author\": {\n          \"type\": \"string\"\n        }\n      },\n      \"required\": [\n        \"book_name\",\n        \"isbn\",\n        \"aisle\",\n        \"author\"\n      ]\n    }\n  ]\n}\n\n\npm.test(\"Check whether the book exists.\", function () {\n    pm.response.to.have.status(200);\n    \n    pm.expect(jsonData[0].isbn).to.eql(pm.collectionVariables.get(\"isbn\"));\n\n    pm.expect(jsonData[0].author).to.eql(pm.collectionVariables.get(\"book_author\")); // author_name is a collection variable\n    \n});\n\npm.test(\"Check the JSON schema.\", function () {\n    pm.response.to.have.jsonSchema(jsonSchema);\n});"
+              "let jsonData = pm.response.json();",
+              "",
+              "let jsonSchema = {",
+              "  \"type\": \"array\",",
+              "  \"items\": [",
+              "    {",
+              "      \"type\": \"object\",",
+              "      \"properties\": {",
+              "        \"book_name\": {",
+              "          \"type\": \"string\"",
+              "        },",
+              "        \"isbn\": {",
+              "          \"type\": \"string\"",
+              "        },",
+              "        \"aisle\": {",
+              "          \"type\": \"string\"",
+              "        },",
+              "        \"author\": {",
+              "          \"type\": \"string\"",
+              "        }",
+              "      },",
+              "      \"required\": [",
+              "        \"book_name\",",
+              "        \"isbn\",",
+              "        \"aisle\",",
+              "        \"author\"",
+              "      ]",
+              "    }",
+              "  ]",
+              "}",
+              "",
+              "",
+              "pm.test(\"Check whether the book exists.\", function () {",
+              "    pm.response.to.have.status(200);",
+              "",
+              "    pm.expect(jsonData[0].isbn).to.eql(",
+              "        pm.collectionVariables.get(\"isbn\")",
+              "    );",
+              "",
+              "    if (pm.iterationData.has(\"book_author\")) {",
+              "        pm.expect(jsonData[0].author).to.eql(",
+              "            pm.iterationData.get(\"book_author\")",
+              "        );",
+              "    } else {",
+              "        pm.expect(jsonData[0].author).to.eql(",
+              "            pm.collectionVariables.get(\"book_author\")",
+              "        );",
+              "    }",
+              "});",
+              "",
+              "pm.test(\"Check the JSON schema.\", function () {",
+              "    pm.response.to.have.jsonSchema(jsonSchema);",
+              "});"
             ]
           }
         }

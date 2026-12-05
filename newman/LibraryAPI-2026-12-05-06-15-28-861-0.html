@@ -472,7 +472,7 @@ body.theme-light code {
                 <a class="nav-link text-white" id="pills-requests-tab" data-toggle="pill" href="#pills-requests" role="tab" aria-controls="pills-requests" aria-selected="false">Total Requests <span class="badge badge-light">15</span></a>
             </li>
             <li class="nav-item bg-danger" data-toggle="tooltip" title="Click to view the Failed Tests">
-                <a class="nav-link text-white" id="pills-failed-tab" data-toggle="pill" href="#pills-failed" role="tab" aria-controls="pills-failed" aria-selected="false">Failed Tests <span class="badge badge-light">5</span></a>
+                <a class="nav-link text-white" id="pills-failed-tab" data-toggle="pill" href="#pills-failed" role="tab" aria-controls="pills-failed" aria-selected="false">Failed Tests <span class="badge badge-light">0</span></a>
             </li>
             <li class="nav-item bg-warning" data-toggle="tooltip" title="Click to view the Skipped Tests">
                 <a class="nav-link text-white" id="pills-skipped-tab" data-toggle="pill" href="#pills-skipped" role="tab" aria-controls="pills-skipped" aria-selected="false">Skipped Tests <span class="badge badge-light">0</span></a>
@@ -483,11 +483,11 @@ body.theme-light code {
 <div class="row">
   <div class="col-md-9 col-lg-12 main">
    <h1 class="display-2 text-center">Newman Run Dashboard</h1>
-   <h5 class="text-center">Saturday, 05 December 2026 11:00:28</h5>
+   <h5 class="text-center">Saturday, 05 December 2026 11:45:28</h5>
    <div class="row">
     <div class="col-lg-3 col-md-6">
      <div class="card text-white card-success">
-      <div class="card-body bg-danger">
+      <div class="card-body bg-success">
        <div class="rotate">
         <i class="fa fa-retweet fa-5x"></i>
        </div>
@@ -509,12 +509,12 @@ body.theme-light code {
     </div>
     <div class="col-lg-3 col-md-6">
      <div class="card text-white card-info">
-      <div class="card-body bg-danger">
+      <div class="card-body bg-success">
        <div class="rotate">
         <i class="fa fa-plus-circle fa-5x"></i>
        </div>
        <h6 class="text-uppercase">Total Failed Tests</h6>
-       <h1 class="display-1">5</h1>
+       <h1 class="display-1">0</h1>
       </div>
      </div>
     </div>
@@ -550,9 +550,9 @@ body.theme-light code {
             <div class="card border-info">
                 <div class="card-body">
                 <h5 class="card-title text-uppercase text-white text-center bg-info">Timings and Data</h5>
-                <span><i class="fas fa-stopwatch"></i></span><strong> Total run duration:</strong> 2.3s<br>
-                <span><i class="fas fa-database"></i></span><strong> Total data received:</strong> 838B<br>
-                <span><i class="fas fa-stopwatch"></i></span><strong> Average response time:</strong> 56ms<br>
+                <span><i class="fas fa-stopwatch"></i></span><strong> Total run duration:</strong> 2.2s<br>
+                <span><i class="fas fa-database"></i></span><strong> Total data received:</strong> 840B<br>
+                <span><i class="fas fa-stopwatch"></i></span><strong> Average response time:</strong> 46ms<br>
                 </div>
             </div>
         </div>
@@ -584,10 +584,10 @@ body.theme-light code {
                         <td class="text-center">30</td>
                         <td class="text-center">0</td>
                     </tr>
-                    <tr class="table-danger">
+                    <tr class="">
                         <td>Assertions</td>
                         <td class="text-center">35</td>
-                        <td class="text-center">5</td>
+                        <td class="text-center">0</td>
                     </tr>
                     <tr class="">
                         <td>Skipped Tests</td>
@@ -608,120 +608,9 @@ body.theme-light code {
             <div class="tab-pane fade" id="pills-failed" role="tabcard" aria-labelledby="pills-failed-tab">
                 <button id="topOfFailuresScreen" class="btn btn-outline-success btn-sm backToTop" onclick="topFunction()">Go To Top</button>
 
-                    <div class="btn-group float-right" role="group" aria-label="Button Group">
-                        <button id="openAllFailed" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 185px;">Expand All Failed Tests</button>
-                    </div>
-                    <br>
-                    <br>
-
-                    <div class="alert alert-danger text-uppercase text-center">
-                        <h4>Showing 5 Failures</h4>
-                    </div>
-                    <div class="col-sm-12 mb-3">
-                    <div class="card-deck">
-                        <div class="card border-danger">
-                            <div class="card-header bg-danger">
-                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-392c358b-ac0d-4b0f-b5f7-85f4b00140e2" aria-expanded="false" aria-controls="collapse" id="fails-392c358b-ac0d-4b0f-b5f7-85f4b00140e2" class="collapsed text-white z-block">
-                                    Iteration 1 - ReferenceError - LibraryAPI - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
-                                </a>
-                            </div>
-                            <div id="fails-collapse-392c358b-ac0d-4b0f-b5f7-85f4b00140e2" class="collapse" aria-labelledby="fails-392c358b-ac0d-4b0f-b5f7-85f4b00140e2">
-                            <div class="card-body">
-                                <h5 ><strong>Failed Test:</strong> Check whether the book exists.</h5>
-                            <hr>
-                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
-                            <div>
-                                <pre><code >jsonData is not defined</code></pre>
-                            </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
-                    <div class="col-sm-12 mb-3">
-                    <div class="card-deck">
-                        <div class="card border-danger">
-                            <div class="card-header bg-danger">
-                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-7644e29a-b391-431e-b803-58098fc0a6ae" aria-expanded="false" aria-controls="collapse" id="fails-7644e29a-b391-431e-b803-58098fc0a6ae" class="collapsed text-white z-block">
-                                    Iteration 2 - ReferenceError - LibraryAPI - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
-                                </a>
-                            </div>
-                            <div id="fails-collapse-7644e29a-b391-431e-b803-58098fc0a6ae" class="collapse" aria-labelledby="fails-7644e29a-b391-431e-b803-58098fc0a6ae">
-                            <div class="card-body">
-                                <h5 ><strong>Failed Test:</strong> Check whether the book exists.</h5>
-                            <hr>
-                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
-                            <div>
-                                <pre><code >jsonData is not defined</code></pre>
-                            </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
-                    <div class="col-sm-12 mb-3">
-                    <div class="card-deck">
-                        <div class="card border-danger">
-                            <div class="card-header bg-danger">
-                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7" aria-expanded="false" aria-controls="collapse" id="fails-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7" class="collapsed text-white z-block">
-                                    Iteration 3 - ReferenceError - LibraryAPI - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
-                                </a>
-                            </div>
-                            <div id="fails-collapse-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7" class="collapse" aria-labelledby="fails-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7">
-                            <div class="card-body">
-                                <h5 ><strong>Failed Test:</strong> Check whether the book exists.</h5>
-                            <hr>
-                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
-                            <div>
-                                <pre><code >jsonData is not defined</code></pre>
-                            </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
-                    <div class="col-sm-12 mb-3">
-                    <div class="card-deck">
-                        <div class="card border-danger">
-                            <div class="card-header bg-danger">
-                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-d498de81-b35b-464a-8604-1cedf0b00167" aria-expanded="false" aria-controls="collapse" id="fails-d498de81-b35b-464a-8604-1cedf0b00167" class="collapsed text-white z-block">
-                                    Iteration 4 - ReferenceError - LibraryAPI - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
-                                </a>
-                            </div>
-                            <div id="fails-collapse-d498de81-b35b-464a-8604-1cedf0b00167" class="collapse" aria-labelledby="fails-d498de81-b35b-464a-8604-1cedf0b00167">
-                            <div class="card-body">
-                                <h5 ><strong>Failed Test:</strong> Check whether the book exists.</h5>
-                            <hr>
-                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
-                            <div>
-                                <pre><code >jsonData is not defined</code></pre>
-                            </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
-                    <div class="col-sm-12 mb-3">
-                    <div class="card-deck">
-                        <div class="card border-danger">
-                            <div class="card-header bg-danger">
-                                <a data-toggle="collapse" href="#" data-target="#fails-collapse-75a7daf5-38ef-47e5-8e0f-84651036d5e7" aria-expanded="false" aria-controls="collapse" id="fails-75a7daf5-38ef-47e5-8e0f-84651036d5e7" class="collapsed text-white z-block">
-                                    Iteration 5 - ReferenceError - LibraryAPI - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top:5px;"></i>
-                                </a>
-                            </div>
-                            <div id="fails-collapse-75a7daf5-38ef-47e5-8e0f-84651036d5e7" class="collapse" aria-labelledby="fails-75a7daf5-38ef-47e5-8e0f-84651036d5e7">
-                            <div class="card-body">
-                                <h5 ><strong>Failed Test:</strong> Check whether the book exists.</h5>
-                            <hr>
-                            <h5 class="card-title text-uppercase text-white text-center bg-danger">Assertion Error Message</h5>
-                            <div>
-                                <pre><code >jsonData is not defined</code></pre>
-                            </div>
-                            </div>
-                            </div>
-                        </div>
-                    </div>
-                    </div>
+                <div class="alert alert-success text-uppercase text-center">
+                     <br><br><h1 class="text-center">There are no failed tests <span><i class="far fa-thumbs-up"></i></span></h1><br><br>
+                </div>
             </div>
 
             <div class="tab-pane fade" id="pills-skipped" role="tabcard" aria-labelledby="pills-skipped-tab">
@@ -736,7 +625,6 @@ body.theme-light code {
             <button id="topOfRequestsScreen" class="btn btn-outline-success btn-sm backToTop" onclick="topFunction()">Go To Top</button>
 
             <div class="btn-group float-right" role="group" aria-label="Button Group">
-                <button id="showOnlyFailures" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width:160px;">Show Failed Iterations</button>
                 <button id="openAll" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 140px;">Expand Folders</button>
                 <button id="openAllRequests" class="btn btn-outline-success btn-sm float-right" style="text-align: center; width: 140px;">Expand Requests</button>
             </div>
@@ -751,16 +639,16 @@ body.theme-light code {
     </div>
     <h6 class="text-uppercase text-muted" id="iterationSelected" style="padding-top: 10px;"></h6>
 	<div class="tab-content" id="execution-data">
-            <div id="folder-2ffd26d8-050b-456f-98b0-3508dd968896" class="card-deck iteration-0">
+            <div id="folder-2ccf9853-e9ad-4dd7-91c3-8167478db4de" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
                     <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-2ffd26d8-050b-456f-98b0-3508dd968896" aria-expanded="false" aria-controls="collapse" id="requests-2ffd26d8-050b-456f-98b0-3508dd968896" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de" aria-expanded="false" aria-controls="collapse" id="requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de" class="collapsed text-white z-block">
                     Iteration: 1 - Add Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-2ffd26d8-050b-456f-98b0-3508dd968896" class="collapse" aria-labelledby="requests-2ffd26d8-050b-456f-98b0-3508dd968896">
+                    <div id="collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de" class="collapse" aria-labelledby="requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -776,7 +664,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 188ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 138ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 41B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -820,7 +708,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">a2f9c06c-a3d8-44af-9214-ebdae9329a9a</td>
+                                                        <td class="text-wrap">375d4ecb-26ad-458a-a2c5-0f32d72d32fc</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -855,7 +743,7 @@ body.theme-light code {
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
             &quot;name&quot;: &quot;Clean Code&quot;,
-            &quot;isbn&quot;: &quot;518&quot;, 
+            &quot;isbn&quot;: &quot;463&quot;, 
             &quot;aisle&quot;: &quot;00&quot;,
             &quot;author&quot;: &quot;Robert C. Martin&quot;
         }</code></pre>
@@ -880,7 +768,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:25 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:26 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -937,10 +825,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;51800&quot;}</code></pre>
+                                                <pre><code id="copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;46300&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1011,16 +899,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b" class="card-deck iteration-0">
+            <div id="folder-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
-                    <div class="card-header  bg-danger iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b" aria-expanded="false" aria-controls="collapse" id="requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b" class="collapsed text-white z-block">
+                    <div class="card-header  bg-success iteration-0">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a" aria-expanded="false" aria-controls="collapse" id="requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a" class="collapsed text-white z-block">
                     Iteration: 1 - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b" class="collapse" aria-labelledby="requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b">
+                    <div id="collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a" class="collapse" aria-labelledby="requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1029,21 +917,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;51800" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;51800</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;46300" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;46300</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 43ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 36ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 81B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>50 %</strong></h5>
+                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1076,7 +964,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">b897d941-9ab3-45bc-95db-acb66a6c529e</td>
+                                                        <td class="text-wrap">ff32e487-52de-44c8-9c24-95019f54f6ce</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1110,7 +998,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:26 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -1167,10 +1055,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15" class="prettyPrint">[{&quot;book_name&quot;:&quot;Clean Code&quot;,&quot;isbn&quot;:&quot;518&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Robert C. Martin&quot;}]</code></pre>
+                                                <pre><code id="copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0" class="prettyPrint">[{&quot;book_name&quot;:&quot;Clean Code&quot;,&quot;isbn&quot;:&quot;463&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Robert C. Martin&quot;}]</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1187,8 +1075,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Check whether the book exists.</td>
+                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
-                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -1201,14 +1089,14 @@ body.theme-light code {
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
-                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">2</td>
+                                                    <td class="text-center">0</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row ">
+                                    <div class="row d-none">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -1218,10 +1106,6 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
-                                                            <tr>
-                                                                <td class="w-45 text-nowrap ">Check whether the book exists.</td>
-                                                                <td class="w-55"><pre><code >jsonData is not defined</code></pre></td>
-                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1239,16 +1123,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-f065075c-e92c-404e-a24a-bd0ac0cc7de4" class="card-deck iteration-0">
+            <div id="folder-2068ff08-8e27-49c5-b28b-49e9d1f936e3" class="card-deck iteration-0">
             <div class="row iteration-0">
                 <div class="col-sm-12 mb-3 iteration-0">
                 <div class="card iteration-0">
                     <div class="card-header  bg-success iteration-0">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4" aria-expanded="false" aria-controls="collapse" id="requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3" aria-expanded="false" aria-controls="collapse" id="requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3" class="collapsed text-white z-block">
                     Iteration: 1 - Delete Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4" class="collapse" aria-labelledby="requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4">
+                    <div id="collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3" class="collapse" aria-labelledby="requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1264,7 +1148,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 49ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 38B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -1308,7 +1192,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">049946e2-4c89-4f1e-bce8-ec5bfd54403b</td>
+                                                        <td class="text-wrap">c5070192-1ce9-41cc-bead-596ef6827866</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1342,7 +1226,7 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-            &quot;ID&quot;: &quot;51800&quot;
+            &quot;ID&quot;: &quot;46300&quot;
         }</code></pre>
                                         </div>
                                         <div class="card-footer">
@@ -1365,7 +1249,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:26 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -1422,10 +1306,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-57059809-3456-4fb0-8799-0b5e21f6576a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
+                                                <pre><code id="copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-57059809-3456-4fb0-8799-0b5e21f6576a">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1490,16 +1374,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-56c61332-43d3-4b5b-a58e-a2db5f98b631" class="card-deck iteration-1">
+            <div id="folder-2b62f8eb-965a-42d0-b59c-dc2be6e75a06" class="card-deck iteration-1">
             <div class="row iteration-1">
                 <div class="col-sm-12 mb-3 iteration-1">
                 <div class="card iteration-1">
                     <div class="card-header  bg-success iteration-1">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631" aria-expanded="false" aria-controls="collapse" id="requests-56c61332-43d3-4b5b-a58e-a2db5f98b631" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06" aria-expanded="false" aria-controls="collapse" id="requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06" class="collapsed text-white z-block">
                     Iteration: 2 - Add Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631" class="collapse" aria-labelledby="requests-56c61332-43d3-4b5b-a58e-a2db5f98b631">
+                    <div id="collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06" class="collapse" aria-labelledby="requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1515,8 +1399,8 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 48ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 40B</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 43ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 41B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
@@ -1559,7 +1443,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">ba26f636-7e3b-436f-b9e0-33fcabbe697f</td>
+                                                        <td class="text-wrap">76e086d6-0813-4fe5-b74d-e2469cede63b</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1575,7 +1459,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Content-Length</td>
-                                                        <td class="text-wrap">130</td>
+                                                        <td class="text-wrap">131</td>
                                                     </tr>
                                                 </tbody>
                                             </table>
@@ -1594,7 +1478,7 @@ body.theme-light code {
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
             &quot;name&quot;: &quot;The Pragmatic Programmer&quot;,
-            &quot;isbn&quot;: &quot;87&quot;, 
+            &quot;isbn&quot;: &quot;659&quot;, 
             &quot;aisle&quot;: &quot;00&quot;,
             &quot;author&quot;: &quot;Andrew Hunt and David Thomas&quot;
         }</code></pre>
@@ -1619,7 +1503,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:26 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -1647,7 +1531,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">40</td>
+                                                    <td class="text-wrap">41</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Keep-Alive</td>
@@ -1676,10 +1560,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;8700&quot;}</code></pre>
+                                                <pre><code id="copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;65900&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1750,16 +1634,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d" class="card-deck iteration-1">
+            <div id="folder-6b5ea55f-8a8e-4b36-beda-193a7bad69cc" class="card-deck iteration-1">
             <div class="row iteration-1">
                 <div class="col-sm-12 mb-3 iteration-1">
                 <div class="card iteration-1">
-                    <div class="card-header  bg-danger iteration-1">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d" aria-expanded="false" aria-controls="collapse" id="requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d" class="collapsed text-white z-block">
+                    <div class="card-header  bg-success iteration-1">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc" aria-expanded="false" aria-controls="collapse" id="requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc" class="collapsed text-white z-block">
                     Iteration: 2 - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d" class="collapse" aria-labelledby="requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d">
+                    <div id="collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc" class="collapse" aria-labelledby="requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -1768,21 +1652,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;8700" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;8700</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;65900" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;65900</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
-                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 106B</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 35ms</span><br>
+                                    <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 107B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>50 %</strong></h5>
+                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -1815,7 +1699,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">86b1b97f-e0b2-44bb-a1de-0c32510141d2</td>
+                                                        <td class="text-wrap">ac75f89c-2fba-4770-8b38-6172c0bdf5eb</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -1849,7 +1733,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -1877,7 +1761,7 @@ body.theme-light code {
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Content-Length</td>
-                                                    <td class="text-wrap">106</td>
+                                                    <td class="text-wrap">107</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Keep-Alive</td>
@@ -1906,10 +1790,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15" class="prettyPrint">[{&quot;book_name&quot;:&quot;The Pragmatic Programmer&quot;,&quot;isbn&quot;:&quot;87&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Andrew Hunt and David Thomas&quot;}]</code></pre>
+                                                <pre><code id="copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0" class="prettyPrint">[{&quot;book_name&quot;:&quot;The Pragmatic Programmer&quot;,&quot;isbn&quot;:&quot;659&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Andrew Hunt and David Thomas&quot;}]</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -1926,8 +1810,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Check whether the book exists.</td>
+                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
-                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -1940,14 +1824,14 @@ body.theme-light code {
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
-                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">2</td>
+                                                    <td class="text-center">0</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row ">
+                                    <div class="row d-none">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -1957,10 +1841,6 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
-                                                            <tr>
-                                                                <td class="w-45 text-nowrap ">Check whether the book exists.</td>
-                                                                <td class="w-55"><pre><code >jsonData is not defined</code></pre></td>
-                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -1978,16 +1858,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30" class="card-deck iteration-1">
+            <div id="folder-13b6c0f5-63f9-4b60-a74f-18eb7862328d" class="card-deck iteration-1">
             <div class="row iteration-1">
                 <div class="col-sm-12 mb-3 iteration-1">
                 <div class="card iteration-1">
                     <div class="card-header  bg-success iteration-1">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30" aria-expanded="false" aria-controls="collapse" id="requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d" aria-expanded="false" aria-controls="collapse" id="requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d" class="collapsed text-white z-block">
                     Iteration: 2 - Delete Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30" class="collapse" aria-labelledby="requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30">
+                    <div id="collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d" class="collapse" aria-labelledby="requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -2003,7 +1883,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 49ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 38B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -2047,7 +1927,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">0eb26f53-281b-49dd-8825-fd509cdc41dd</td>
+                                                        <td class="text-wrap">50e58708-731c-4bff-a85a-35a4fe3dfef4</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -2063,7 +1943,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Content-Length</td>
-                                                        <td class="text-wrap">22</td>
+                                                        <td class="text-wrap">23</td>
                                                     </tr>
                                                 </tbody>
                                             </table>
@@ -2081,7 +1961,7 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-            &quot;ID&quot;: &quot;8700&quot;
+            &quot;ID&quot;: &quot;65900&quot;
         }</code></pre>
                                         </div>
                                         <div class="card-footer">
@@ -2104,7 +1984,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -2161,10 +2041,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-57059809-3456-4fb0-8799-0b5e21f6576a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
+                                                <pre><code id="copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-57059809-3456-4fb0-8799-0b5e21f6576a">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -2229,16 +2109,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-031f3795-4e15-4936-959c-e9d683baf9f3" class="card-deck iteration-2">
+            <div id="folder-35383e96-2bfd-4e0c-8035-24d4e4face01" class="card-deck iteration-2">
             <div class="row iteration-2">
                 <div class="col-sm-12 mb-3 iteration-2">
                 <div class="card iteration-2">
                     <div class="card-header  bg-success iteration-2">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-031f3795-4e15-4936-959c-e9d683baf9f3" aria-expanded="false" aria-controls="collapse" id="requests-031f3795-4e15-4936-959c-e9d683baf9f3" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-35383e96-2bfd-4e0c-8035-24d4e4face01" aria-expanded="false" aria-controls="collapse" id="requests-35383e96-2bfd-4e0c-8035-24d4e4face01" class="collapsed text-white z-block">
                     Iteration: 3 - Add Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-031f3795-4e15-4936-959c-e9d683baf9f3" class="collapse" aria-labelledby="requests-031f3795-4e15-4936-959c-e9d683baf9f3">
+                    <div id="collapse-35383e96-2bfd-4e0c-8035-24d4e4face01" class="collapse" aria-labelledby="requests-35383e96-2bfd-4e0c-8035-24d4e4face01">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -2254,7 +2134,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 50ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 41B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -2298,7 +2178,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">ed290135-2629-40af-b9c0-6eb377c93560</td>
+                                                        <td class="text-wrap">cc9fdb12-15d4-496c-98f8-c98d6002ac01</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -2333,7 +2213,7 @@ body.theme-light code {
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
             &quot;name&quot;: &quot;Design Patterns&quot;,
-            &quot;isbn&quot;: &quot;482&quot;, 
+            &quot;isbn&quot;: &quot;523&quot;, 
             &quot;aisle&quot;: &quot;00&quot;,
             &quot;author&quot;: &quot;Erich Gamma&quot;
         }</code></pre>
@@ -2358,7 +2238,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:26 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -2415,10 +2295,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;48200&quot;}</code></pre>
+                                                <pre><code id="copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;52300&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -2489,16 +2369,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-2a3f21dd-d542-4083-8330-f4e1301df2b4" class="card-deck iteration-2">
+            <div id="folder-525949e1-63a6-4c9f-b201-a6a21f908e35" class="card-deck iteration-2">
             <div class="row iteration-2">
                 <div class="col-sm-12 mb-3 iteration-2">
                 <div class="card iteration-2">
-                    <div class="card-header  bg-danger iteration-2">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4" aria-expanded="false" aria-controls="collapse" id="requests-2a3f21dd-d542-4083-8330-f4e1301df2b4" class="collapsed text-white z-block">
+                    <div class="card-header  bg-success iteration-2">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-525949e1-63a6-4c9f-b201-a6a21f908e35" aria-expanded="false" aria-controls="collapse" id="requests-525949e1-63a6-4c9f-b201-a6a21f908e35" class="collapsed text-white z-block">
                     Iteration: 3 - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4" class="collapse" aria-labelledby="requests-2a3f21dd-d542-4083-8330-f4e1301df2b4">
+                    <div id="collapse-525949e1-63a6-4c9f-b201-a6a21f908e35" class="collapse" aria-labelledby="requests-525949e1-63a6-4c9f-b201-a6a21f908e35">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -2507,21 +2387,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;48200" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;48200</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;52300" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;52300</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 35ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 81B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>50 %</strong></h5>
+                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -2554,7 +2434,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">f50db9aa-eef8-4815-bccd-0adbf3013e57</td>
+                                                        <td class="text-wrap">a0c96475-57a3-4c1a-b20a-fd6efb107ba7</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -2588,7 +2468,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -2645,10 +2525,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15" class="prettyPrint">[{&quot;book_name&quot;:&quot;Design Patterns&quot;,&quot;isbn&quot;:&quot;482&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Erich Gamma&quot;}]</code></pre>
+                                                <pre><code id="copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0" class="prettyPrint">[{&quot;book_name&quot;:&quot;Design Patterns&quot;,&quot;isbn&quot;:&quot;523&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Erich Gamma&quot;}]</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -2665,8 +2545,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Check whether the book exists.</td>
+                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
-                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -2679,14 +2559,14 @@ body.theme-light code {
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
-                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">2</td>
+                                                    <td class="text-center">0</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row ">
+                                    <div class="row d-none">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -2696,10 +2576,6 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
-                                                            <tr>
-                                                                <td class="w-45 text-nowrap ">Check whether the book exists.</td>
-                                                                <td class="w-55"><pre><code >jsonData is not defined</code></pre></td>
-                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -2717,16 +2593,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348" class="card-deck iteration-2">
+            <div id="folder-d188849d-2b08-4b3a-b7b3-89193f8b5df4" class="card-deck iteration-2">
             <div class="row iteration-2">
                 <div class="col-sm-12 mb-3 iteration-2">
                 <div class="card iteration-2">
                     <div class="card-header  bg-success iteration-2">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348" aria-expanded="false" aria-controls="collapse" id="requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4" aria-expanded="false" aria-controls="collapse" id="requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4" class="collapsed text-white z-block">
                     Iteration: 3 - Delete Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348" class="collapse" aria-labelledby="requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348">
+                    <div id="collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4" class="collapse" aria-labelledby="requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -2742,7 +2618,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 50ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 41ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 38B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -2786,7 +2662,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">f8808d25-e05f-4379-976c-cc22fb7090de</td>
+                                                        <td class="text-wrap">d592173d-3929-4d1b-adcd-1af0b4857f6a</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -2820,7 +2696,7 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-            &quot;ID&quot;: &quot;48200&quot;
+            &quot;ID&quot;: &quot;52300&quot;
         }</code></pre>
                                         </div>
                                         <div class="card-footer">
@@ -2843,7 +2719,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -2900,10 +2776,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-57059809-3456-4fb0-8799-0b5e21f6576a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
+                                                <pre><code id="copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-57059809-3456-4fb0-8799-0b5e21f6576a">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -2968,16 +2844,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-b74fe073-0c76-4e19-98c8-42748641c6a2" class="card-deck iteration-3">
+            <div id="folder-52150081-e955-48e9-9541-739bfc4a96f1" class="card-deck iteration-3">
             <div class="row iteration-3">
                 <div class="col-sm-12 mb-3 iteration-3">
                 <div class="card iteration-3">
                     <div class="card-header  bg-success iteration-3">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-b74fe073-0c76-4e19-98c8-42748641c6a2" aria-expanded="false" aria-controls="collapse" id="requests-b74fe073-0c76-4e19-98c8-42748641c6a2" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-52150081-e955-48e9-9541-739bfc4a96f1" aria-expanded="false" aria-controls="collapse" id="requests-52150081-e955-48e9-9541-739bfc4a96f1" class="collapsed text-white z-block">
                     Iteration: 4 - Add Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-b74fe073-0c76-4e19-98c8-42748641c6a2" class="collapse" aria-labelledby="requests-b74fe073-0c76-4e19-98c8-42748641c6a2">
+                    <div id="collapse-52150081-e955-48e9-9541-739bfc4a96f1" class="collapse" aria-labelledby="requests-52150081-e955-48e9-9541-739bfc4a96f1">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -2993,7 +2869,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 51ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 41B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -3037,7 +2913,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">d1abadaa-896e-41b1-90ed-e87278977c8c</td>
+                                                        <td class="text-wrap">0085cec5-c724-4265-a526-9c5d60413ac6</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -3072,7 +2948,7 @@ body.theme-light code {
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
             &quot;name&quot;: &quot;Introduction to Algorithms&quot;,
-            &quot;isbn&quot;: &quot;280&quot;, 
+            &quot;isbn&quot;: &quot;800&quot;, 
             &quot;aisle&quot;: &quot;00&quot;,
             &quot;author&quot;: &quot;Thomas H. Cormen&quot;
         }</code></pre>
@@ -3097,7 +2973,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -3154,10 +3030,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;28000&quot;}</code></pre>
+                                                <pre><code id="copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;80000&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -3228,16 +3104,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-3fae3950-2114-42c8-ab14-9e1bac7e0a43" class="card-deck iteration-3">
+            <div id="folder-b963fe09-22a7-4486-84cc-1a377b783144" class="card-deck iteration-3">
             <div class="row iteration-3">
                 <div class="col-sm-12 mb-3 iteration-3">
                 <div class="card iteration-3">
-                    <div class="card-header  bg-danger iteration-3">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43" aria-expanded="false" aria-controls="collapse" id="requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43" class="collapsed text-white z-block">
+                    <div class="card-header  bg-success iteration-3">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-b963fe09-22a7-4486-84cc-1a377b783144" aria-expanded="false" aria-controls="collapse" id="requests-b963fe09-22a7-4486-84cc-1a377b783144" class="collapsed text-white z-block">
                     Iteration: 4 - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43" class="collapse" aria-labelledby="requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43">
+                    <div id="collapse-b963fe09-22a7-4486-84cc-1a377b783144" class="collapse" aria-labelledby="requests-b963fe09-22a7-4486-84cc-1a377b783144">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -3246,21 +3122,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;28000" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;28000</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;80000" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;80000</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 34ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 97B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>50 %</strong></h5>
+                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -3293,7 +3169,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">f57250a6-de5c-4504-9c41-3a3b072ecafa</td>
+                                                        <td class="text-wrap">9cae4af5-584b-4500-896a-251d727fa99f</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -3327,7 +3203,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:27 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -3384,10 +3260,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15" class="prettyPrint">[{&quot;book_name&quot;:&quot;Introduction to Algorithms&quot;,&quot;isbn&quot;:&quot;280&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Thomas H. Cormen&quot;}]</code></pre>
+                                                <pre><code id="copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0" class="prettyPrint">[{&quot;book_name&quot;:&quot;Introduction to Algorithms&quot;,&quot;isbn&quot;:&quot;800&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Thomas H. Cormen&quot;}]</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -3404,8 +3280,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Check whether the book exists.</td>
+                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
-                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -3418,14 +3294,14 @@ body.theme-light code {
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
-                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">2</td>
+                                                    <td class="text-center">0</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row ">
+                                    <div class="row d-none">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -3435,10 +3311,6 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
-                                                            <tr>
-                                                                <td class="w-45 text-nowrap ">Check whether the book exists.</td>
-                                                                <td class="w-55"><pre><code >jsonData is not defined</code></pre></td>
-                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -3456,16 +3328,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005" class="card-deck iteration-3">
+            <div id="folder-745c7fd1-f90d-4800-ba00-285f42d756b7" class="card-deck iteration-3">
             <div class="row iteration-3">
                 <div class="col-sm-12 mb-3 iteration-3">
                 <div class="card iteration-3">
                     <div class="card-header  bg-success iteration-3">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005" aria-expanded="false" aria-controls="collapse" id="requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-745c7fd1-f90d-4800-ba00-285f42d756b7" aria-expanded="false" aria-controls="collapse" id="requests-745c7fd1-f90d-4800-ba00-285f42d756b7" class="collapsed text-white z-block">
                     Iteration: 4 - Delete Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005" class="collapse" aria-labelledby="requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005">
+                    <div id="collapse-745c7fd1-f90d-4800-ba00-285f42d756b7" class="collapse" aria-labelledby="requests-745c7fd1-f90d-4800-ba00-285f42d756b7">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -3481,7 +3353,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 47ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 43ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 38B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -3525,7 +3397,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">bb28b1d8-a0a5-4546-9e0b-95ffb701e9b1</td>
+                                                        <td class="text-wrap">dad3863f-6b0a-4d5c-bd9d-fd45b3cd9c7c</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -3559,7 +3431,7 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-            &quot;ID&quot;: &quot;28000&quot;
+            &quot;ID&quot;: &quot;80000&quot;
         }</code></pre>
                                         </div>
                                         <div class="card-footer">
@@ -3582,7 +3454,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:28 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -3639,10 +3511,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-57059809-3456-4fb0-8799-0b5e21f6576a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
+                                                <pre><code id="copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-57059809-3456-4fb0-8799-0b5e21f6576a">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -3707,16 +3579,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-25bccd87-9e27-4b42-8b62-07c252acbdef" class="card-deck iteration-4">
+            <div id="folder-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f" class="card-deck iteration-4">
             <div class="row iteration-4">
                 <div class="col-sm-12 mb-3 iteration-4">
                 <div class="card iteration-4">
                     <div class="card-header  bg-success iteration-4">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-25bccd87-9e27-4b42-8b62-07c252acbdef" aria-expanded="false" aria-controls="collapse" id="requests-25bccd87-9e27-4b42-8b62-07c252acbdef" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f" aria-expanded="false" aria-controls="collapse" id="requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f" class="collapsed text-white z-block">
                     Iteration: 5 - Add Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-25bccd87-9e27-4b42-8b62-07c252acbdef" class="collapse" aria-labelledby="requests-25bccd87-9e27-4b42-8b62-07c252acbdef">
+                    <div id="collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f" class="collapse" aria-labelledby="requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -3732,7 +3604,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 50ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 47ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 41B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -3776,7 +3648,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">c93bdbc7-2007-4735-8b84-902ba058a668</td>
+                                                        <td class="text-wrap">2b0ce3ef-4b01-4835-9d45-5173df396719</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -3811,7 +3683,7 @@ body.theme-light code {
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-0" class="prettyPrint">{
             &quot;name&quot;: &quot;Refactoring&quot;,
-            &quot;isbn&quot;: &quot;468&quot;, 
+            &quot;isbn&quot;: &quot;113&quot;, 
             &quot;aisle&quot;: &quot;00&quot;,
             &quot;author&quot;: &quot;Martin Fowler&quot;
         }</code></pre>
@@ -3836,7 +3708,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:28 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -3893,10 +3765,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;46800&quot;}</code></pre>
+                                                <pre><code id="copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9" class="prettyPrint">{&quot;Msg&quot;:&quot;successfully added&quot;,&quot;ID&quot;:&quot;11300&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-61a0868e-7606-44fb-88f4-dba5dba14eb5">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-9f563cb5-8fa8-4392-b22d-9b9f1fa06ae9">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -3967,16 +3839,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-856cf9c0-8810-415d-825b-28fc4ca42fd0" class="card-deck iteration-4">
+            <div id="folder-c5942af1-1ff4-4739-b13c-27ecdb244df9" class="card-deck iteration-4">
             <div class="row iteration-4">
                 <div class="col-sm-12 mb-3 iteration-4">
                 <div class="card iteration-4">
-                    <div class="card-header  bg-danger iteration-4">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0" aria-expanded="false" aria-controls="collapse" id="requests-856cf9c0-8810-415d-825b-28fc4ca42fd0" class="collapsed text-white z-block">
+                    <div class="card-header  bg-success iteration-4">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9" aria-expanded="false" aria-controls="collapse" id="requests-c5942af1-1ff4-4739-b13c-27ecdb244df9" class="collapsed text-white z-block">
                     Iteration: 5 - Get Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0" class="collapse" aria-labelledby="requests-856cf9c0-8810-415d-825b-28fc4ca42fd0">
+                    <div id="collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9" class="collapse" aria-labelledby="requests-c5942af1-1ff4-4739-b13c-27ecdb244df9">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -3985,21 +3857,21 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Request Method:</strong> <span class="badge-outline-success badge badge-success"> GET</span><br>
-                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;46800" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;46800</a><br>
+                                    <span><i class="fas fa-info-circle"></i></span><strong> Request URL:</strong> <a href="https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;11300" target="_blank">https://rahulshettyacademy.com//Library/GetBook.php?ID&#x3D;11300</a><br>
                                     </div>
                                 </div>
                                 <div class="card border-info" style="width: 50rem;">
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 41ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 34ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 79B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
                                     <div>
                                         <div class="progress" style="height: 40px;">
-                                            <div class="progress-bar  bg-danger" style="width: 100%" role="progressbar">
-                                            <h5 style="padding-top:5px;"><strong>50 %</strong></h5>
+                                            <div class="progress-bar  bg-success" style="width: 100%" role="progressbar">
+                                            <h5 style="padding-top:5px;"><strong>100 %</strong></h5>
                                             </div>
                                         </div>
                                     </div>
@@ -4032,7 +3904,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">423a1c8c-3a6a-460b-9a47-17efa45cf071</td>
+                                                        <td class="text-wrap">5c2997cd-33f1-48f8-ba66-36816f8c9897</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -4066,7 +3938,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:28 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -4123,10 +3995,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15" class="prettyPrint">[{&quot;book_name&quot;:&quot;Refactoring&quot;,&quot;isbn&quot;:&quot;468&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Martin Fowler&quot;}]</code></pre>
+                                                <pre><code id="copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0" class="prettyPrint">[{&quot;book_name&quot;:&quot;Refactoring&quot;,&quot;isbn&quot;:&quot;113&quot;,&quot;aisle&quot;:&quot;0&quot;,&quot;author&quot;:&quot;Martin Fowler&quot;}]</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-daa4d85c-110d-4965-a4fd-4937cbe3ca15">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-c3489461-b030-409d-b0d5-676c1f5e9eb0">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -4143,8 +4015,8 @@ body.theme-light code {
                                             <tbody>
                                                 <tr >
                                                     <td >Check whether the book exists.</td>
+                                                    <td class="text-center bg-success">1</td>
                                                     <td class="text-center ">0</td>
-                                                    <td class="text-center bg-danger">1</td>
                                                     <td class="text-center ">0</td>
                                                 </tr>
                                                 <tr >
@@ -4157,14 +4029,14 @@ body.theme-light code {
                                             <tfoot>
                                                 <tr class="bg-light">
                                                     <td><strong>Total</strong></td>
-                                                    <td class="text-center">1</td>
-                                                    <td class="text-center">1</td>
+                                                    <td class="text-center">2</td>
+                                                    <td class="text-center">0</td>
                                                     <td class="text-center">0</td>
                                                 </tr>
                                             </tfoot>
                                         </table>
                                     </div>
-                                    <div class="row ">
+                                    <div class="row d-none">
                                     <div class="col-sm-12 mb-3">
                                         <div class="card-deck">
                                         <div class="card border-danger" style="width: 50rem;">
@@ -4174,10 +4046,6 @@ body.theme-light code {
                                                     <table class="table table-hover">
                                                     <thead><tr class="text-nowrap"><th>Test Name</th><th>Assertion Error</th></tr></thead>
                                                         <tbody>
-                                                            <tr>
-                                                                <td class="w-45 text-nowrap ">Check whether the book exists.</td>
-                                                                <td class="w-55"><pre><code >jsonData is not defined</code></pre></td>
-                                                            </tr>
                                                         </tbody>
                                                     </table>
                                                 </div>
@@ -4195,16 +4063,16 @@ body.theme-light code {
                 </div>
             </div>
             </div>
-            <div id="folder-143f0cbf-3159-41a7-baf7-468d4d60d814" class="card-deck iteration-4">
+            <div id="folder-4c7c15f2-6a33-49be-99c6-552816ac02fa" class="card-deck iteration-4">
             <div class="row iteration-4">
                 <div class="col-sm-12 mb-3 iteration-4">
                 <div class="card iteration-4">
                     <div class="card-header  bg-success iteration-4">
-                        <a data-toggle="collapse" href="#" data-target="#collapse-143f0cbf-3159-41a7-baf7-468d4d60d814" aria-expanded="false" aria-controls="collapse" id="requests-143f0cbf-3159-41a7-baf7-468d4d60d814" class="collapsed text-white z-block">
+                        <a data-toggle="collapse" href="#" data-target="#collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa" aria-expanded="false" aria-controls="collapse" id="requests-4c7c15f2-6a33-49be-99c6-552816ac02fa" class="collapsed text-white z-block">
                     Iteration: 5 - Delete Book <i class="float-lg-right fa fa-chevron-down" style="padding-top: 5px;"></i>
                 </a>
                     </div>
-                    <div id="collapse-143f0cbf-3159-41a7-baf7-468d4d60d814" class="collapse" aria-labelledby="requests-143f0cbf-3159-41a7-baf7-468d4d60d814">
+                    <div id="collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa" class="collapse" aria-labelledby="requests-4c7c15f2-6a33-49be-99c6-552816ac02fa">
                     <div class="card-body">
                         <div class="row">
                             <div class="col-sm-12 mb-3">
@@ -4220,7 +4088,7 @@ body.theme-light code {
                                     <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Information</h5>
                                     <span><i class="fas fa-info-circle"></i></span><strong> Response Code:</strong> <span class="float-right badge-outline badge badge-success"> 200 - OK</span><br>
-                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 50ms</span><br>
+                                    <span><i class="fas fa-stopwatch"></i></span><strong> Mean time per request:</strong> <span class="float-right badge-outline badge badge-success"> 42ms</span><br>
                                     <span><i class="fas fa-database"></i></span><strong> Mean size per request:</strong> <span class="float-right badge-outline badge badge-success"> 38B</span><br>
                                     <hr>
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Test Pass Percentage</h5>
@@ -4264,7 +4132,7 @@ body.theme-light code {
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Postman-Token</td>
-                                                        <td class="text-wrap">3aff7a90-30fa-468e-af58-accb5b05db6b</td>
+                                                        <td class="text-wrap">299e198a-899e-4cc8-b21e-3ae6a108d0dc</td>
                                                     </tr>
                                                     <tr>
                                                         <td class="text-nowrap">Host</td>
@@ -4298,7 +4166,7 @@ body.theme-light code {
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Request Body</h5>
                                         <div class="dyn-height">
                                             <pre><code id="copyReqText-2" class="prettyPrint">{
-            &quot;ID&quot;: &quot;46800&quot;
+            &quot;ID&quot;: &quot;11300&quot;
         }</code></pre>
                                         </div>
                                         <div class="card-footer">
@@ -4321,7 +4189,7 @@ body.theme-light code {
                                             <tbody>
                                                 <tr>
                                                     <td class="text-nowrap">Date</td>
-                                                    <td class="text-wrap">Sat, 05 Dec 2026 05:30:27 GMT</td>
+                                                    <td class="text-wrap">Sat, 05 Dec 2026 06:15:28 GMT</td>
                                                 </tr>
                                                 <tr>
                                                     <td class="text-nowrap">Server</td>
@@ -4378,10 +4246,10 @@ body.theme-light code {
                                 <div class="card-body">
                                     <h5 class="card-title text-uppercase text-white text-center bg-info">Response Body</h5>
                                         <div class="dyn-height">
-                                                <pre><code id="copyText-57059809-3456-4fb0-8799-0b5e21f6576a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
+                                                <pre><code id="copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a" class="prettyPrint">{&quot;msg&quot;:&quot;book is successfully deleted&quot;}</code></pre>
                                         </div>
                                         <div class="card-footer">
-                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-57059809-3456-4fb0-8799-0b5e21f6576a">Copy to Clipboard</button>
+                                            <button class="btn btn-outline-secondary btn-sm copyButton" type="button" data-clipboard-action="copy" data-clipboard-target="#copyText-0bc8b4e9-d7bb-432b-977f-a7816496730a">Copy to Clipboard</button>
                                         </div>
                                 </div>
                             </div>
@@ -4512,29 +4380,29 @@ $('#openAll').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-0').removeClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-0').addClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-1').removeClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-1').addClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-2').removeClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-2').addClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-3').removeClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-3').addClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-4').removeClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-4').addClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-0').removeClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-0').addClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-1').removeClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-1').addClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-2').removeClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-2').addClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-3').removeClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-3').addClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-4').removeClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-4').addClass('show')
         $('#openAll').html("Collapse Folders");
         break;
     case 2:
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-0').addClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-0').removeClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-1').addClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-1').removeClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-2').addClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-2').removeClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-3').addClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-3').removeClass('show')
-            $('#folder-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-4').addClass('collapsed')
-            $('#folder-collapse-be0c945e-99d3-469b-89ce-dd36ae8b8711-iteration-4').removeClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-0').addClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-0').removeClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-1').addClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-1').removeClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-2').addClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-2').removeClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-3').addClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-3').removeClass('show')
+            $('#folder-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-4').addClass('collapsed')
+            $('#folder-collapse-cf0389a0-20b2-4c5e-889a-44bf8e5afdec-iteration-4').removeClass('show')
         $('#openAll').html("Expand Folders");
         break;
 }
@@ -4550,129 +4418,129 @@ $('#openAllRequests').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#requests-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('collapsed')
-            $('#collapse-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('collapsed')
-            $('#requests-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('show')
-            $('#collapse-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('show')
-            $('#requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('collapsed')
-            $('#collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('collapsed')
-            $('#requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('show')
-            $('#collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('show')
-            $('#requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('collapsed')
-            $('#collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('collapsed')
-            $('#requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('show')
-            $('#collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('show')
-            $('#requests-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('collapsed')
-            $('#collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('collapsed')
-            $('#requests-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('show')
-            $('#collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('show')
-            $('#requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('collapsed')
-            $('#collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('collapsed')
-            $('#requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('show')
-            $('#collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('show')
-            $('#requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('collapsed')
-            $('#collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('collapsed')
-            $('#requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('show')
-            $('#collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('show')
-            $('#requests-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('collapsed')
-            $('#collapse-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('collapsed')
-            $('#requests-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('show')
-            $('#collapse-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('show')
-            $('#requests-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('collapsed')
-            $('#collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('collapsed')
-            $('#requests-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('show')
-            $('#collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('show')
-            $('#requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('collapsed')
-            $('#collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('collapsed')
-            $('#requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('show')
-            $('#collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('show')
-            $('#requests-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('collapsed')
-            $('#collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('collapsed')
-            $('#requests-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('show')
-            $('#collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('show')
-            $('#requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('collapsed')
-            $('#collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('collapsed')
-            $('#requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('show')
-            $('#collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('show')
-            $('#requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('collapsed')
-            $('#collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('collapsed')
-            $('#requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('show')
-            $('#collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('show')
-            $('#requests-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('collapsed')
-            $('#collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('collapsed')
-            $('#requests-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('show')
-            $('#collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('show')
-            $('#requests-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('collapsed')
-            $('#collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('collapsed')
-            $('#requests-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('show')
-            $('#collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('show')
-            $('#requests-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('collapsed')
-            $('#collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('collapsed')
-            $('#requests-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('show')
-            $('#collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('show')
+            $('#requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('collapsed')
+            $('#collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('collapsed')
+            $('#requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('show')
+            $('#collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('show')
+            $('#requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('collapsed')
+            $('#collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('collapsed')
+            $('#requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('show')
+            $('#collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('show')
+            $('#requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('collapsed')
+            $('#collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('collapsed')
+            $('#requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('show')
+            $('#collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('show')
+            $('#requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('collapsed')
+            $('#collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('collapsed')
+            $('#requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('show')
+            $('#collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('show')
+            $('#requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('collapsed')
+            $('#collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('collapsed')
+            $('#requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('show')
+            $('#collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('show')
+            $('#requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('collapsed')
+            $('#collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('collapsed')
+            $('#requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('show')
+            $('#collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('show')
+            $('#requests-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('collapsed')
+            $('#collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('collapsed')
+            $('#requests-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('show')
+            $('#collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('show')
+            $('#requests-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('collapsed')
+            $('#collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('collapsed')
+            $('#requests-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('show')
+            $('#collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('show')
+            $('#requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('collapsed')
+            $('#collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('collapsed')
+            $('#requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('show')
+            $('#collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('show')
+            $('#requests-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('collapsed')
+            $('#collapse-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('collapsed')
+            $('#requests-52150081-e955-48e9-9541-739bfc4a96f1').addClass('show')
+            $('#collapse-52150081-e955-48e9-9541-739bfc4a96f1').addClass('show')
+            $('#requests-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('collapsed')
+            $('#collapse-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('collapsed')
+            $('#requests-b963fe09-22a7-4486-84cc-1a377b783144').addClass('show')
+            $('#collapse-b963fe09-22a7-4486-84cc-1a377b783144').addClass('show')
+            $('#requests-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('collapsed')
+            $('#collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('collapsed')
+            $('#requests-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('show')
+            $('#collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('show')
+            $('#requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('collapsed')
+            $('#collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('collapsed')
+            $('#requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('show')
+            $('#collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('show')
+            $('#requests-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('collapsed')
+            $('#collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('collapsed')
+            $('#requests-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('show')
+            $('#collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('show')
+            $('#requests-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('collapsed')
+            $('#collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('collapsed')
+            $('#requests-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('show')
+            $('#collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('show')
         $('#openAllRequests').html("Collapse Requests");
         break;
     case 2:
-            $('#requests-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('collapsed')
-            $('#collapse-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('collapsed')
-            $('#requests-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('show')
-            $('#collapse-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('show')
-            $('#requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('collapsed')
-            $('#collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('collapsed')
-            $('#requests-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('show')
-            $('#collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('show')
-            $('#requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('collapsed')
-            $('#collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('collapsed')
-            $('#requests-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('show')
-            $('#collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('show')
-            $('#requests-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('collapsed')
-            $('#collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('collapsed')
-            $('#requests-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('show')
-            $('#collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('show')
-            $('#requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('collapsed')
-            $('#collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('collapsed')
-            $('#requests-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('show')
-            $('#collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('show')
-            $('#requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('collapsed')
-            $('#collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('collapsed')
-            $('#requests-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('show')
-            $('#collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('show')
-            $('#requests-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('collapsed')
-            $('#collapse-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('collapsed')
-            $('#requests-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('show')
-            $('#collapse-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('show')
-            $('#requests-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('collapsed')
-            $('#collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('collapsed')
-            $('#requests-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('show')
-            $('#collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('show')
-            $('#requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('collapsed')
-            $('#collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('collapsed')
-            $('#requests-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('show')
-            $('#collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('show')
-            $('#requests-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('collapsed')
-            $('#collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('collapsed')
-            $('#requests-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('show')
-            $('#collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('show')
-            $('#requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('collapsed')
-            $('#collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('collapsed')
-            $('#requests-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('show')
-            $('#collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('show')
-            $('#requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('collapsed')
-            $('#collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('collapsed')
-            $('#requests-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('show')
-            $('#collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('show')
-            $('#requests-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('collapsed')
-            $('#collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('collapsed')
-            $('#requests-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('show')
-            $('#collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('show')
-            $('#requests-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('collapsed')
-            $('#collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('collapsed')
-            $('#requests-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('show')
-            $('#collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('show')
-            $('#requests-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('collapsed')
-            $('#collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('collapsed')
-            $('#requests-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('show')
-            $('#collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('show')
+            $('#requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('collapsed')
+            $('#collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('collapsed')
+            $('#requests-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('show')
+            $('#collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('show')
+            $('#requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('collapsed')
+            $('#collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('collapsed')
+            $('#requests-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('show')
+            $('#collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('show')
+            $('#requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('collapsed')
+            $('#collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('collapsed')
+            $('#requests-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('show')
+            $('#collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('show')
+            $('#requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('collapsed')
+            $('#collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('collapsed')
+            $('#requests-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('show')
+            $('#collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('show')
+            $('#requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('collapsed')
+            $('#collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('collapsed')
+            $('#requests-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('show')
+            $('#collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('show')
+            $('#requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('collapsed')
+            $('#collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('collapsed')
+            $('#requests-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('show')
+            $('#collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('show')
+            $('#requests-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('collapsed')
+            $('#collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('collapsed')
+            $('#requests-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('show')
+            $('#collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('show')
+            $('#requests-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('collapsed')
+            $('#collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('collapsed')
+            $('#requests-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('show')
+            $('#collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('show')
+            $('#requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('collapsed')
+            $('#collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('collapsed')
+            $('#requests-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('show')
+            $('#collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('show')
+            $('#requests-52150081-e955-48e9-9541-739bfc4a96f1').addClass('collapsed')
+            $('#collapse-52150081-e955-48e9-9541-739bfc4a96f1').addClass('collapsed')
+            $('#requests-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('show')
+            $('#collapse-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('show')
+            $('#requests-b963fe09-22a7-4486-84cc-1a377b783144').addClass('collapsed')
+            $('#collapse-b963fe09-22a7-4486-84cc-1a377b783144').addClass('collapsed')
+            $('#requests-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('show')
+            $('#collapse-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('show')
+            $('#requests-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('collapsed')
+            $('#collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('collapsed')
+            $('#requests-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('show')
+            $('#collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('show')
+            $('#requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('collapsed')
+            $('#collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('collapsed')
+            $('#requests-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('show')
+            $('#collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('show')
+            $('#requests-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('collapsed')
+            $('#collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('collapsed')
+            $('#requests-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('show')
+            $('#collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('show')
+            $('#requests-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('collapsed')
+            $('#collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('collapsed')
+            $('#requests-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('show')
+            $('#collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('show')
         $('#openAllRequests').html("Expand Requests");
         break;
 }
@@ -4688,129 +4556,129 @@ $('#openAllSkipped').on('click', function(e) {
 let clickCount = $(this).data("clickCount") || 1
 switch (clickCount){
     case 1:
-            $('#skipped-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('collapsed')
-            $('#skipped-collapse-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('collapsed')
-            $('#skipped-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('show')
-            $('#skipped-collapse-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('show')
-            $('#skipped-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('collapsed')
-            $('#skipped-collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('collapsed')
-            $('#skipped-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('show')
-            $('#skipped-collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('show')
-            $('#skipped-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('collapsed')
-            $('#skipped-collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('collapsed')
-            $('#skipped-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('show')
-            $('#skipped-collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('show')
-            $('#skipped-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('collapsed')
-            $('#skipped-collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('collapsed')
-            $('#skipped-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('show')
-            $('#skipped-collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('show')
-            $('#skipped-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('collapsed')
-            $('#skipped-collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('collapsed')
-            $('#skipped-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('show')
-            $('#skipped-collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('show')
-            $('#skipped-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('collapsed')
-            $('#skipped-collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('collapsed')
-            $('#skipped-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('show')
-            $('#skipped-collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('show')
-            $('#skipped-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('collapsed')
-            $('#skipped-collapse-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('collapsed')
-            $('#skipped-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('show')
-            $('#skipped-collapse-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('show')
-            $('#skipped-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('collapsed')
-            $('#skipped-collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('collapsed')
-            $('#skipped-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('show')
-            $('#skipped-collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('show')
-            $('#skipped-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('collapsed')
-            $('#skipped-collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('collapsed')
-            $('#skipped-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('show')
-            $('#skipped-collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('show')
-            $('#skipped-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('collapsed')
-            $('#skipped-collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('collapsed')
-            $('#skipped-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('show')
-            $('#skipped-collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('show')
-            $('#skipped-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('collapsed')
-            $('#skipped-collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('collapsed')
-            $('#skipped-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('show')
-            $('#skipped-collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('show')
-            $('#skipped-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('collapsed')
-            $('#skipped-collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('collapsed')
-            $('#skipped-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('show')
-            $('#skipped-collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('show')
-            $('#skipped-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('collapsed')
-            $('#skipped-collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('collapsed')
-            $('#skipped-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('show')
-            $('#skipped-collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('show')
-            $('#skipped-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('collapsed')
-            $('#skipped-collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('collapsed')
-            $('#skipped-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('show')
-            $('#skipped-collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('show')
-            $('#skipped-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('collapsed')
-            $('#skipped-collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('collapsed')
-            $('#skipped-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('show')
-            $('#skipped-collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('show')
+            $('#skipped-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('collapsed')
+            $('#skipped-collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('collapsed')
+            $('#skipped-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('show')
+            $('#skipped-collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('show')
+            $('#skipped-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('collapsed')
+            $('#skipped-collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('collapsed')
+            $('#skipped-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('show')
+            $('#skipped-collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('show')
+            $('#skipped-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('collapsed')
+            $('#skipped-collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('collapsed')
+            $('#skipped-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('show')
+            $('#skipped-collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('show')
+            $('#skipped-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('collapsed')
+            $('#skipped-collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('collapsed')
+            $('#skipped-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('show')
+            $('#skipped-collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('show')
+            $('#skipped-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('collapsed')
+            $('#skipped-collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('collapsed')
+            $('#skipped-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('show')
+            $('#skipped-collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('show')
+            $('#skipped-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('collapsed')
+            $('#skipped-collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('collapsed')
+            $('#skipped-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('show')
+            $('#skipped-collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('show')
+            $('#skipped-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('collapsed')
+            $('#skipped-collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('collapsed')
+            $('#skipped-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('show')
+            $('#skipped-collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('show')
+            $('#skipped-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('collapsed')
+            $('#skipped-collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('collapsed')
+            $('#skipped-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('show')
+            $('#skipped-collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('show')
+            $('#skipped-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('collapsed')
+            $('#skipped-collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('collapsed')
+            $('#skipped-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('show')
+            $('#skipped-collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('show')
+            $('#skipped-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('collapsed')
+            $('#skipped-collapse-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('collapsed')
+            $('#skipped-52150081-e955-48e9-9541-739bfc4a96f1').addClass('show')
+            $('#skipped-collapse-52150081-e955-48e9-9541-739bfc4a96f1').addClass('show')
+            $('#skipped-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('collapsed')
+            $('#skipped-collapse-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('collapsed')
+            $('#skipped-b963fe09-22a7-4486-84cc-1a377b783144').addClass('show')
+            $('#skipped-collapse-b963fe09-22a7-4486-84cc-1a377b783144').addClass('show')
+            $('#skipped-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('collapsed')
+            $('#skipped-collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('collapsed')
+            $('#skipped-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('show')
+            $('#skipped-collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('show')
+            $('#skipped-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('collapsed')
+            $('#skipped-collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('collapsed')
+            $('#skipped-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('show')
+            $('#skipped-collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('show')
+            $('#skipped-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('collapsed')
+            $('#skipped-collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('collapsed')
+            $('#skipped-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('show')
+            $('#skipped-collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('show')
+            $('#skipped-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('collapsed')
+            $('#skipped-collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('collapsed')
+            $('#skipped-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('show')
+            $('#skipped-collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('show')
         $('#openAllSkipped').html("Collapse All Skipped Tests");
         break;
     case 2:
-            $('#skipped-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('collapsed')
-            $('#skipped-collapse-2ffd26d8-050b-456f-98b0-3508dd968896').addClass('collapsed')
-            $('#skipped-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('show')
-            $('#skipped-collapse-2ffd26d8-050b-456f-98b0-3508dd968896').removeClass('show')
-            $('#skipped-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('collapsed')
-            $('#skipped-collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').addClass('collapsed')
-            $('#skipped-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('show')
-            $('#skipped-collapse-2fbcdfd2-8a47-4d8f-b431-3de502e4d10b').removeClass('show')
-            $('#skipped-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('collapsed')
-            $('#skipped-collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').addClass('collapsed')
-            $('#skipped-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('show')
-            $('#skipped-collapse-f065075c-e92c-404e-a24a-bd0ac0cc7de4').removeClass('show')
-            $('#skipped-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('collapsed')
-            $('#skipped-collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').addClass('collapsed')
-            $('#skipped-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('show')
-            $('#skipped-collapse-56c61332-43d3-4b5b-a58e-a2db5f98b631').removeClass('show')
-            $('#skipped-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('collapsed')
-            $('#skipped-collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').addClass('collapsed')
-            $('#skipped-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('show')
-            $('#skipped-collapse-b8c8ebf2-ad0e-4cd7-9efe-54b88d4af57d').removeClass('show')
-            $('#skipped-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('collapsed')
-            $('#skipped-collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').addClass('collapsed')
-            $('#skipped-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('show')
-            $('#skipped-collapse-bd97d7dc-9402-43ec-83e2-ed3dbe3e0f30').removeClass('show')
-            $('#skipped-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('collapsed')
-            $('#skipped-collapse-031f3795-4e15-4936-959c-e9d683baf9f3').addClass('collapsed')
-            $('#skipped-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('show')
-            $('#skipped-collapse-031f3795-4e15-4936-959c-e9d683baf9f3').removeClass('show')
-            $('#skipped-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('collapsed')
-            $('#skipped-collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').addClass('collapsed')
-            $('#skipped-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('show')
-            $('#skipped-collapse-2a3f21dd-d542-4083-8330-f4e1301df2b4').removeClass('show')
-            $('#skipped-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('collapsed')
-            $('#skipped-collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').addClass('collapsed')
-            $('#skipped-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('show')
-            $('#skipped-collapse-e3fcaf22-8b11-4fd3-9d0f-81aa329b2348').removeClass('show')
-            $('#skipped-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('collapsed')
-            $('#skipped-collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').addClass('collapsed')
-            $('#skipped-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('show')
-            $('#skipped-collapse-b74fe073-0c76-4e19-98c8-42748641c6a2').removeClass('show')
-            $('#skipped-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('collapsed')
-            $('#skipped-collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').addClass('collapsed')
-            $('#skipped-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('show')
-            $('#skipped-collapse-3fae3950-2114-42c8-ab14-9e1bac7e0a43').removeClass('show')
-            $('#skipped-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('collapsed')
-            $('#skipped-collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').addClass('collapsed')
-            $('#skipped-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('show')
-            $('#skipped-collapse-4a3b33f7-fe5f-48cd-b762-b3b0b18dd005').removeClass('show')
-            $('#skipped-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('collapsed')
-            $('#skipped-collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').addClass('collapsed')
-            $('#skipped-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('show')
-            $('#skipped-collapse-25bccd87-9e27-4b42-8b62-07c252acbdef').removeClass('show')
-            $('#skipped-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('collapsed')
-            $('#skipped-collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').addClass('collapsed')
-            $('#skipped-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('show')
-            $('#skipped-collapse-856cf9c0-8810-415d-825b-28fc4ca42fd0').removeClass('show')
-            $('#skipped-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('collapsed')
-            $('#skipped-collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').addClass('collapsed')
-            $('#skipped-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('show')
-            $('#skipped-collapse-143f0cbf-3159-41a7-baf7-468d4d60d814').removeClass('show')
+            $('#skipped-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('collapsed')
+            $('#skipped-collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').addClass('collapsed')
+            $('#skipped-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('show')
+            $('#skipped-collapse-2ccf9853-e9ad-4dd7-91c3-8167478db4de').removeClass('show')
+            $('#skipped-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('collapsed')
+            $('#skipped-collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').addClass('collapsed')
+            $('#skipped-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('show')
+            $('#skipped-collapse-1cb0247c-76e1-4904-b9bf-fbfc0f998b8a').removeClass('show')
+            $('#skipped-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('collapsed')
+            $('#skipped-collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').addClass('collapsed')
+            $('#skipped-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('show')
+            $('#skipped-collapse-2068ff08-8e27-49c5-b28b-49e9d1f936e3').removeClass('show')
+            $('#skipped-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('collapsed')
+            $('#skipped-collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').addClass('collapsed')
+            $('#skipped-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('show')
+            $('#skipped-collapse-2b62f8eb-965a-42d0-b59c-dc2be6e75a06').removeClass('show')
+            $('#skipped-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('collapsed')
+            $('#skipped-collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').addClass('collapsed')
+            $('#skipped-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('show')
+            $('#skipped-collapse-6b5ea55f-8a8e-4b36-beda-193a7bad69cc').removeClass('show')
+            $('#skipped-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('collapsed')
+            $('#skipped-collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').addClass('collapsed')
+            $('#skipped-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('show')
+            $('#skipped-collapse-13b6c0f5-63f9-4b60-a74f-18eb7862328d').removeClass('show')
+            $('#skipped-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('collapsed')
+            $('#skipped-collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').addClass('collapsed')
+            $('#skipped-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('show')
+            $('#skipped-collapse-35383e96-2bfd-4e0c-8035-24d4e4face01').removeClass('show')
+            $('#skipped-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('collapsed')
+            $('#skipped-collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').addClass('collapsed')
+            $('#skipped-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('show')
+            $('#skipped-collapse-525949e1-63a6-4c9f-b201-a6a21f908e35').removeClass('show')
+            $('#skipped-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('collapsed')
+            $('#skipped-collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').addClass('collapsed')
+            $('#skipped-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('show')
+            $('#skipped-collapse-d188849d-2b08-4b3a-b7b3-89193f8b5df4').removeClass('show')
+            $('#skipped-52150081-e955-48e9-9541-739bfc4a96f1').addClass('collapsed')
+            $('#skipped-collapse-52150081-e955-48e9-9541-739bfc4a96f1').addClass('collapsed')
+            $('#skipped-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('show')
+            $('#skipped-collapse-52150081-e955-48e9-9541-739bfc4a96f1').removeClass('show')
+            $('#skipped-b963fe09-22a7-4486-84cc-1a377b783144').addClass('collapsed')
+            $('#skipped-collapse-b963fe09-22a7-4486-84cc-1a377b783144').addClass('collapsed')
+            $('#skipped-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('show')
+            $('#skipped-collapse-b963fe09-22a7-4486-84cc-1a377b783144').removeClass('show')
+            $('#skipped-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('collapsed')
+            $('#skipped-collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').addClass('collapsed')
+            $('#skipped-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('show')
+            $('#skipped-collapse-745c7fd1-f90d-4800-ba00-285f42d756b7').removeClass('show')
+            $('#skipped-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('collapsed')
+            $('#skipped-collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').addClass('collapsed')
+            $('#skipped-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('show')
+            $('#skipped-collapse-5cf6d679-4d73-4a9b-9ea8-b167e51bf53f').removeClass('show')
+            $('#skipped-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('collapsed')
+            $('#skipped-collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').addClass('collapsed')
+            $('#skipped-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('show')
+            $('#skipped-collapse-c5942af1-1ff4-4739-b13c-27ecdb244df9').removeClass('show')
+            $('#skipped-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('collapsed')
+            $('#skipped-collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').addClass('collapsed')
+            $('#skipped-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('show')
+            $('#skipped-collapse-4c7c15f2-6a33-49be-99c6-552816ac02fa').removeClass('show')
         $('#openAllSkipped').html("Expand All Skipped Tests");
         break;
 }
@@ -4828,69 +4696,9 @@ let failedItemContent
 let failedItemHeading
 switch (clickCount){
     case 1:
-            failedItemHeading = $('#fails-392c358b-ac0d-4b0f-b5f7-85f4b00140e2');
-            failedItemContent = $("#fails-collapse-392c358b-ac0d-4b0f-b5f7-85f4b00140e2");
-            failedItemHeading.removeClass('collapsed')
-            failedItemContent.removeClass('collapsed')
-            failedItemHeading.addClass('show')
-            failedItemContent.addClass('show')
-            failedItemHeading = $('#fails-7644e29a-b391-431e-b803-58098fc0a6ae');
-            failedItemContent = $("#fails-collapse-7644e29a-b391-431e-b803-58098fc0a6ae");
-            failedItemHeading.removeClass('collapsed')
-            failedItemContent.removeClass('collapsed')
-            failedItemHeading.addClass('show')
-            failedItemContent.addClass('show')
-            failedItemHeading = $('#fails-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7');
-            failedItemContent = $("#fails-collapse-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7");
-            failedItemHeading.removeClass('collapsed')
-            failedItemContent.removeClass('collapsed')
-            failedItemHeading.addClass('show')
-            failedItemContent.addClass('show')
-            failedItemHeading = $('#fails-d498de81-b35b-464a-8604-1cedf0b00167');
-            failedItemContent = $("#fails-collapse-d498de81-b35b-464a-8604-1cedf0b00167");
-            failedItemHeading.removeClass('collapsed')
-            failedItemContent.removeClass('collapsed')
-            failedItemHeading.addClass('show')
-            failedItemContent.addClass('show')
-            failedItemHeading = $('#fails-75a7daf5-38ef-47e5-8e0f-84651036d5e7');
-            failedItemContent = $("#fails-collapse-75a7daf5-38ef-47e5-8e0f-84651036d5e7");
-            failedItemHeading.removeClass('collapsed')
-            failedItemContent.removeClass('collapsed')
-            failedItemHeading.addClass('show')
-            failedItemContent.addClass('show')
         $('#openAllFailed').html("Collapse All Failed Tests");
         break;
     case 2:
-            failedItemHeading = $('#fails-392c358b-ac0d-4b0f-b5f7-85f4b00140e2');
-            failedItemContent = $("#fails-collapse-392c358b-ac0d-4b0f-b5f7-85f4b00140e2");
-            failedItemHeading.removeClass('show')
-            failedItemContent.removeClass('show')
-            failedItemHeading.addClass('collapsed')
-            failedItemContent.addClass('collapsed')
-            failedItemHeading = $('#fails-7644e29a-b391-431e-b803-58098fc0a6ae');
-            failedItemContent = $("#fails-collapse-7644e29a-b391-431e-b803-58098fc0a6ae");
-            failedItemHeading.removeClass('show')
-            failedItemContent.removeClass('show')
-            failedItemHeading.addClass('collapsed')
-            failedItemContent.addClass('collapsed')
-            failedItemHeading = $('#fails-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7');
-            failedItemContent = $("#fails-collapse-9fcd667a-3ebf-47e0-89bb-1bf6f519f0d7");
-            failedItemHeading.removeClass('show')
-            failedItemContent.removeClass('show')
-            failedItemHeading.addClass('collapsed')
-            failedItemContent.addClass('collapsed')
-            failedItemHeading = $('#fails-d498de81-b35b-464a-8604-1cedf0b00167');
-            failedItemContent = $("#fails-collapse-d498de81-b35b-464a-8604-1cedf0b00167");
-            failedItemHeading.removeClass('show')
-            failedItemContent.removeClass('show')
-            failedItemHeading.addClass('collapsed')
-            failedItemContent.addClass('collapsed')
-            failedItemHeading = $('#fails-75a7daf5-38ef-47e5-8e0f-84651036d5e7');
-            failedItemContent = $("#fails-collapse-75a7daf5-38ef-47e5-8e0f-84651036d5e7");
-            failedItemHeading.removeClass('show')
-            failedItemContent.removeClass('show')
-            failedItemHeading.addClass('collapsed')
-            failedItemContent.addClass('collapsed')
         $('#openAllFailed').html("Expand All Failed Tests");
         break;
 }
@@ -5015,8 +4823,6 @@ function scrollFunction() {
     document.getElementById("openAllRequests").style.display = "none";
 
 
-    document.getElementById("showOnlyFailures").style.display = "none";
-    document.getElementById("openAllFailed").style.display = "none";
   } else {
     document.getElementById("topOfRequestsScreen").style.display = "none";
     document.getElementById("topOfFailuresScreen").style.display = "none";
@@ -5024,8 +4830,6 @@ function scrollFunction() {
     document.getElementById("openAll").style.display = "block";
     document.getElementById("openAllRequests").style.display = "block";
 
-    document.getElementById("showOnlyFailures").style.display = "block";
-    document.getElementById("openAllFailed").style.display = "block";
   }
 }
 
@@ -5088,11 +4892,6 @@ window.onload = function () {
   document.getElementById('iteration-0').click();
   document.getElementById('iterationSelected').innerHTML = `Iteration ${document.getElementById('iteration-0').innerHTML} selected`
 
-    $("#iteration-0").removeClass('itPassed').addClass('itFailed')
-    $("#iteration-1").removeClass('itPassed').addClass('itFailed')
-    $("#iteration-2").removeClass('itPassed').addClass('itFailed')
-    $("#iteration-3").removeClass('itPassed').addClass('itFailed')
-    $("#iteration-4").removeClass('itPassed').addClass('itFailed')
 }
 </script>
 
