@@ -1,104 +1,180 @@
-# Library API Testing – Postman
+# Library API Testing – Postman & Newman
 
 ## 📌 Project Overview
 
-This project demonstrates API testing using **Postman** for a Library Management API.
+This project demonstrates REST API testing and automation for a Library Management API using Postman and Newman.
 
-It covers the basic CRUD operations for managing books, including adding, retrieving, and deleting books.
-
-The project uses Postman collection variables, environment variables, pre-request scripts, and automated test scripts to validate API responses.
+It covers adding, retrieving, and deleting books, along with automated response validation, dynamic test data generation, data-driven testing setup, command-line execution, and HTML report generation.
 
 ## 🛠️ Tools & Technologies
 
 - Postman
+- Newman CLI
+- Newman Reporter HTML Extra
+- Node.js & npm
+- JavaScript
 - REST API
-- JavaScript (Postman Scripts)
 - JSON
+- CSV
 - Git & GitHub
 
 ## 📂 Project Structure
 
 ```text
-Library-API-Testing/
+Library-API-Testing-Postman/
 │
-├── Postman/
-│   ├── LibraryAPI.postman_collection.json
-│   └── LibraryEnvironment.postman_environment.json
-│
-├── README.md
-└── .gitignore
+├── newman/
+│   └── Generated HTML Reports
+├── BookTestAPIData.csv
+├── LibraryAPI.postman_collection.json
+├── LibraryEnvironment.postman_environment.json
+└── README.md
 ```
 
-## 🚀 API Operations
+## 🚀 API Endpoints
 
-### 1. Add Book
-- Method: POST
-- Endpoint: `/Library/Addbook.php`
-- Generates a random ISBN.
-- Uses dynamic variables for book name, author, and ISBN.
-- Validates response status, headers, response time, and book ID.
-
-### 2. Get Book
-- Method: GET
-- Endpoint: `/Library/GetBook.php?ID={{bookID}}`
-- Retrieves book details using the Book ID.
-- Validates book information and JSON schema.
-
-### 3. Delete Book
-- Method: POST
-- Endpoint: `/Library/DeleteBook.php`
-- Deletes a book using its Book ID.
-- Validates the response and JSON schema.
-
-## ⚙️ Setup Instructions
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/SaiSivarajuIN/Library-API-Testing.git
-   ```
-
-2. Open Postman.
-
-3. Import the following files:
-   - `LibraryAPI.postman_collection.json`
-   - `LibraryEnvironment.postman_environment.json`
-
-4. Select the imported **Library Environment**.
-
-5. Configure the `companyCode` collection variable with your desired prefix.
-
-6. Verify the `base_url` environment variable.
-
-7. Run the collection using Postman Collection Runner.
+| Operation | Method | Endpoint |
+|---|---|---|
+| Add Book | POST | /Library/Addbook.php |
+| Get Book | GET | /Library/GetBook.php |
+| Delete Book | POST | /Library/DeleteBook.php |
 
 ## 🧪 Testing Features
 
-- Dynamic test data generation.
-- Pre-request scripts.
-- Environment and collection variables.
-- HTTP status code validation.
-- Response header validation.
-- Response time validation.
-- JSON schema validation.
-- Book ID logic validation.
-- Automated cleanup using Delete Book.
+- HTTP status code validation
+- Response body validation
+- Response header validation
+- Response time validation
+- JSON schema validation
+- Dynamic ISBN generation
+- Book ID validation
+- Pre-request and post-response scripts
+- Collection and environment variables
+- CSV-based data-driven testing setup
+- Command-line test execution
+- HTML test report generation
+- Test data cleanup
+
+## ⚙️ Execute Using Postman
+
+1. Clone or download this repository.
+2. Open Postman.
+3. Import the collection and environment JSON files.
+4. Select the Library Environment.
+5. Configure the required collection variables.
+6. Open Collection Runner.
+7. Select the CSV test data file if required.
+8. Run the collection and verify the results.
+
+## 💻 Newman CLI
+
+Newman is a command-line interface (CLI) tool used to execute Postman collections directly from the terminal without opening the Postman application.
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Install Newman
+
+```bash
+npm install -g newman
+```
+
+### Verify Installation
+
+```bash
+newman --version
+```
+
+### 1. Execute a Postman Collection
+
+```bash
+newman run LibraryAPI.postman_collection.json
+```
+
+The required environment variables must be available for successful execution.
+
+### 2. Execute a Collection with CSV Test Data
+
+```bash
+newman run LibraryAPI.postman_collection.json -d BookTestAPIData.csv -e LibraryEnvironment.postman_environment.json
+```
+
+### 3. Execute a Collection with an External Environment
+
+```bash
+newman run LibraryAPI.postman_collection.json -e LibraryEnvironment.postman_environment.json
+```
+
+### Newman Quick Reference
+
+| Option | Description |
+|---|---|
+| run | Execute a Postman collection |
+| -d | Provide external test data |
+| -e | Provide an environment file |
+| -r | Specify reporters |
+| -n | Specify iteration count |
+
+## 📊 Newman HTML Extra Reporter
+
+Newman Reporter HTML Extra generates detailed HTML reports for API test execution.
+
+### Install HTML Extra Reporter
+
+```bash
+npm install -g newman-reporter-htmlextra
+```
+
+### 4. Generate HTML Reports
+
+Execute the collection with environment variables and generate an HTML report:
+
+```bash
+newman run LibraryAPI.postman_collection.json -e LibraryEnvironment.postman_environment.json -r htmlextra
+```
+
+Execute the collection with CSV test data, environment variables, and HTML reporting:
+
+```bash
+newman run LibraryAPI.postman_collection.json -d BookTestAPIData.csv -e LibraryEnvironment.postman_environment.json -r htmlextra
+```
+
+### Generate CLI and HTML Reports Together
+
+```bash
+newman run LibraryAPI.postman_collection.json -d BookTestAPIData.csv -e LibraryEnvironment.postman_environment.json -r cli,htmlextra
+```
+
+The generated HTML reports are stored in the `newman/` directory by default.
+
+### Report Details
+
+- Total requests
+- Total iterations
+- Passed and failed assertions
+- Request and response details
+- Response execution time
+- Test execution summary
 
 ## 🎯 Learning Outcomes
 
-- Understanding REST API testing.
-- Creating and executing Postman collections.
-- Writing JavaScript-based automated test scripts.
-- Working with dynamic variables.
-- Validating API responses.
-- Managing API testing projects using GitHub.
+- REST API testing using Postman
+- Automated API testing using JavaScript
+- Dynamic test data generation
+- Data-driven testing using CSV files
+- Environment and collection variable management
+- API automation using Newman CLI
+- HTML test report generation
+- Version control using Git and GitHub
 
 ## 👨‍💻 Author
 
 **Sai**
 
-GitHub: https://github.com/SaiSivarajuIN
+API Testing | Software Testing | QA Automation
 
 ---
 
-⭐ If you find this project useful, feel free to star the repository!
+⭐ Feel free to star this repository if you find it useful.
