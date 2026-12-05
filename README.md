@@ -1,3 +1,5 @@
+![API Automation Testing](https://github.com/SaiSivarajuIN/Library-API-Testing-Postman/actions/workflows/api-testing.yml/badge.svg)
+
 # Library API Testing – Postman & Newman
 
 ## 📌 Project Overview
