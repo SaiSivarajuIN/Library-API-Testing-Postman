@@ -160,6 +160,12 @@ The generated HTML reports are stored in the `newman/` directory by default.
 - Response execution time
 - Test execution summary
 
+### Reports Preview
+
+![Newman Report – Summary View](screenshots/newman1.png)
+
+![Newman Report – Detailed View](screenshots/newman2.png)
+
 ## 🔄 CI/CD Automation – GitHub Actions
 
 This project integrates GitHub Actions with Newman CLI to automate REST API testing.
