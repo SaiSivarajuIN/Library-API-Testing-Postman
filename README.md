@@ -2,7 +2,7 @@
 
 # Library API Testing – Postman & Newman
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates REST API testing and automation for a Library Management API using Postman and Newman.
 
